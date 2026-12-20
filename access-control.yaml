@@ -191,6 +191,14 @@ teams:
       - mbrandenburger
       - pfi79
       - tock-ibm
+  - name: smartbft-admins
+    maintainers:
+      - yacovm
+    members:
+      - C0rWin
+      - HagarMeir
+      - pfi79
+      - tock-ibm
   - name: smartbft-maintainers
     maintainers:
       - yacovm
@@ -406,5 +414,6 @@ repositories:
   - name: SmartBFT
     teams:
       security-managers: read
-      smartbft-maintainers: admin
+      smartbft-admins: admin
+      smartbft-maintainers: maintain
     visibility: public
