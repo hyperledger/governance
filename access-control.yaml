@@ -406,5 +406,5 @@ repositories:
   - name: SmartBFT
     teams:
       security-managers: read
-      smartbft-maintainers: maintain
+      smartbft-maintainers: admin
     visibility: public
